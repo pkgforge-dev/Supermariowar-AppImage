@@ -15,7 +15,7 @@ get-debloated-pkgs --add-common --prefer-nano libdecor-mini
 echo "Building Super Mario War..."
 echo "---------------------------------------------------------------"
 REPO="https://github.com/mmatyas/supermariowar"
-VERSION="$(git ls-remote "$REPO" refs/heads/sdl3 | cut -c 1-9)"
+VERSION="$(git ls-remote "$REPO" | cut -c 1-9)"
 git clone --recursive --depth 1 "$REPO" ./supermariowar
 echo "$VERSION" > ~/version
 
